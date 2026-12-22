@@ -2,6 +2,7 @@
 
 - 🔭 I currently work at WM Trading as a Full Stack Developer 
 - 🌱 I'm currently immersed in the field of Java, SpringBoot, and Angular.
+- Self hosting a lot of cool stuff.
 
  <div style="display: inline_block; align-items: center;text-align: center">
   <a href="https://github.com/kevinviana">
